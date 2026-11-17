@@ -12,7 +12,7 @@ Source: the DS701 course site. Download: `https://tools4ds.github.io/ds701/data/
 | Column | Type as loaded by pandas | Description |
 | --- | --- | --- |
 | `votes` | `object` | funny, useful and cool vote counts |
-| `user_id` | `str` | uswer ID number |
+| `user_id` | `str` | user ID number |
 | `review_id` | `str` | review ID number|
 | `stars` | `int64` | star rating (1 to 5) |
 | `date` | `datetime64[us]` | date |
