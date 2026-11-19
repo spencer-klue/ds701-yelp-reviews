@@ -2,7 +2,7 @@
 
 ## Q1
 
-How well do the TF-IDF features predict at least one funny vote on a review, against the majority vote class baseline, and which terms carry the strongest predictive signal?
+How well do the TF-IDF features predict at least one funny vote on a review, against the majority class baseline, and which terms carry the strongest predictive signal?
 
 ## Q2
 
