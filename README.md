@@ -84,8 +84,21 @@ docs/GIT_WORKFLOW.md      git workflow
 
 ### Jerry Joseph
 - **How I used AI:**
+
+  - **Understanding the workflow:** At the start, I used ChatGPT and Claude to map out the overall project so I had a clear picture of what each stage (EDA, modeling, evaluation, report) should accomplish.
+  - **Initial EDA and dataset understanding:** I used AI to help me understand the structure of the Yelp data (the nested votes column, the vote distributions, review length and the review counts per year) and to decide which checks the EDA needed before topic modeling.
+  - **Validating the planned analysis:** Once I had an analysis plan, I discussed it with AI to check whether my chosen approaches (TF-IDF, NMF, LSA + k-means, logistic regression) were appropriate for this data, and to understand why certain results came out the way they did.
+  - **Learning the methods:** I asked AI to explain the concepts in simple terms with examples (TF-IDF, NMF vs SVD, choosing the number of topics, ARI, odds ratios, Model A vs Model B), so I could understand and explain each step myself.
+  - **Code structure and flow:** I used Claude Code and GitHub Copilot to organize the notebook into logical sections and keep the code readable and consistent.
+  - **Error resolution:** When I ran into errors, I used ChatGPT and Claude to understand the cause of each one before fixing it.
+  
 - **Challenges and reflections:**
 
+  - **Formulating the question:** It was challenging to formulate the initial question, so it took some time to understand the data well enough to ask something that could actually be answered.
+  - **Skewed vote data:** Most reviews get zero votes and a few get more than 50, so simple averages were misleading. I learned to use "at least one vote" as the outcome instead.
+  - **Separating topic from other factors:** Older and longer reviews get more votes regardless of topic. Some EDA patterns, such as complaints getting more useful votes, disappeared once age, length and stars were held fixed. This showed me why controls matter.
+  - **Keeping text and results in sync:** After re-running the notebook, a few numbers changed slightly, and I had to make sure the written explanations and the report matched the final outputs.
+  - **Reflection:** AI was most useful for understanding concepts and checking my reasoning. I still had to verify every result myself and be able to explain each step in my own words.
 ### Hyunseo Nam
 - **How I used AI:**
 - **Challenges and reflections:**
