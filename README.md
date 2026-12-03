@@ -100,7 +100,12 @@ docs/GIT_WORKFLOW.md      git workflow
   - **Keeping text and results in sync:** After re-running the notebook, a few numbers changed slightly, and I had to make sure the written explanations and the report matched the final outputs.
 ### Hyunseo Nam
 - **How I used AI:**
+
+    I used ChatGPT to help plan the Q3 analysis pipeline. During the human audit, I also used it to translate or clarify review text that I found difficult to understand.
+          
 - **Challenges and reflections:**
+
+    AI-generated suggestions and translations were not always reliable, especially when a review’s meaning depended on context. I reviewed the suggestions carefully and made the final decisions about the audit labels and analysis. And AI was helpful for organizing the analysis, but it did not provide enough depth when interpreting the causal analysis. I needed to think through the assumptions, results, and limitations myself.
 
 ### Spencer Klue
 - **How I used AI:**
