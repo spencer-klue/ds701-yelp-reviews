@@ -7,3 +7,5 @@ jupyter==1.1.1
 ipykernel==7.4.0
 statsmodels==0.15.0
 networkx==3.7
+nltk==3.10.4
+wordcloud==1.9.6
