@@ -98,7 +98,6 @@ docs/GIT_WORKFLOW.md      git workflow
   - **Skewed vote data:** Most reviews get zero votes and a few get more than 50, so simple averages were misleading. I learned to use "at least one vote" as the outcome instead.
   - **Separating topic from other factors:** Older and longer reviews get more votes regardless of topic. Some EDA patterns, such as complaints getting more useful votes, disappeared once age, length and stars were held fixed. This showed me why controls matter.
   - **Keeping text and results in sync:** After re-running the notebook, a few numbers changed slightly, and I had to make sure the written explanations and the report matched the final outputs.
-  - **Reflection:** AI was most useful for understanding concepts and checking my reasoning. I still had to verify every result myself and be able to explain each step in my own words.
 ### Hyunseo Nam
 - **How I used AI:**
 - **Challenges and reflections:**
