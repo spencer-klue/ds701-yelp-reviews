@@ -15,3 +15,9 @@ Individual contributions by team member.
 - Report writing for Q3
 
 ## Spencer Klue
+
+- Repository setup
+- Causal diagram for Q3
+- Q1: EDA
+- Q1: Prediction of funny votes with TF-IDF and metadata 
+- Report writing for Q1
